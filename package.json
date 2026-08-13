@@ -1,0 +1,14 @@
+{
+  "name": "inkspace-module-2",
+  "version": "1.0.0",
+  "description": "Codomax Module 2 - InkSpace backend with Node.js and Express.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
